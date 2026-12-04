@@ -1,0 +1,18 @@
+[project]
+name = "p256scan"
+version = "1.0.0"
+description = "Auditoria passiva de P-256 e prontidao pos-quantica na borda TLS"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+src = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "Q", "BLE", "ISC", "C4", "SIM"]
+ignore = ["BLE001", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]

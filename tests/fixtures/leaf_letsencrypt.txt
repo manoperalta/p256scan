@@ -1,0 +1,76 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            05:9a:7f:66:12:06:ab:66:ab:71:71:41:40:0d:f2:86:5b:4a
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C=US, O=Let's Encrypt, CN=YE2
+        Validity
+            Not Before: Oct 19 02:54:25 2026 GMT
+            Not After : Jan 17 02:54:24 2027 GMT
+        Subject: CN=safestack.com.br
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:0d:5a:dd:cd:c5:60:20:4f:1c:7f:6d:f4:ae:68:
+                    5d:87:86:15:bb:2c:69:90:1d:52:e6:85:39:c2:ac:
+                    06:17:b5:88:bd:e9:09:c5:f8:f4:ff:f8:32:8e:57:
+                    b8:65:24:6c:4f:fe:c6:ef:f6:57:a9:13:7d:2c:56:
+                    b1:d9:e6:a2:92
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                94:EF:12:AE:1E:AC:ED:58:31:C5:06:31:E9:83:A1:17:FD:A0:8B:DC
+            X509v3 Authority Key Identifier: 
+                B9:59:F2:8E:CF:22:F0:86:D3:37:48:FF:76:14:18:BA:82:D8:55:87
+            Authority Information Access: 
+                CA Issuers - URI:http://ye2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:safestack.com.br, DNS:www.safestack.com.br
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://ye2.c.lencr.org/75.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 44:C2:BD:0C:E9:14:0E:64:A5:C9:4A:01:93:0A:5A:A1:
+                                BB:35:97:0E:00:EE:11:16:89:68:2A:1C:44:D7:B5:66
+                    Timestamp : Oct 19 03:52:55.156 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:93:6F:2C:BB:5C:A6:D2:A7:88:1D:09:
+                                98:5D:3B:46:51:39:1A:9F:B5:84:D0:37:BD:5B:B9:6D:
+                                58:2D:D9:BC:28:02:20:39:D4:AF:65:5E:23:AC:62:A6:
+                                B9:99:B0:E6:14:05:57:8D:A1:0A:73:D4:0D:28:B5:D5:
+                                F1:5A:9A:0F:CC:7A:CA
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 44:E8:22:FC:2B:AB:0E:92:EE:D0:E9:FA:D6:96:64:60:
+                                27:76:D0:17:60:E0:89:05:09:C9:23:A1:B0:3F:C3:7F
+                    Timestamp : Oct 19 03:52:52.046 2026 GMT
+                    Extensions: 00:00:05:00:0C:8F:7E:5A
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:6C:7C:92:D2:2F:49:76:95:56:A9:8E:89:
+                                88:F1:09:0B:57:B4:AE:EA:D2:FF:F9:6A:B6:06:10:E1:
+                                19:02:6C:BA:02:21:00:83:56:28:A1:15:87:44:0F:0D:
+                                5B:54:C9:27:50:90:33:D4:1F:58:7E:03:1A:44:37:AA:
+                                E5:08:60:20:83:34:D5
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:66:02:31:00:f5:1d:86:f3:99:ad:e6:77:7b:2e:47:6f:f6:
+        a8:f8:6d:27:f2:67:39:05:98:21:97:f6:11:ff:ef:c5:63:8e:
+        28:c0:af:3a:6b:62:0f:cc:f2:a4:2b:1f:92:76:64:33:b1:02:
+        31:00:81:67:50:62:a5:79:3f:b8:2d:8a:05:d8:bd:67:8c:0c:
+        01:cf:ef:76:a7:5d:80:6b:bc:c0:c1:e9:48:ea:56:11:6d:56:
+        a2:a0:f1:c0:41:38:37:af:e0:44:95:82:94:86

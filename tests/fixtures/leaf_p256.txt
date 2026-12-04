@@ -1,0 +1,37 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            1b:e7:89:a0:6c:e6:19:90:aa:2f:66:24:19:e7:27:d1:b5:7e:26:44
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C=BR, O=Teste Interno, CN=CA Interna P-256
+        Validity
+            Not Before: Dec  4 18:54:03 2026 GMT
+            Not After : Dec  4 18:54:03 2027 GMT
+        Subject: CN=localhost
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:ad:02:5d:5c:3c:51:bd:b8:4b:cd:db:35:ce:77:
+                    70:08:6d:32:25:da:4e:c0:5a:72:48:c4:63:84:47:
+                    cc:d0:c7:80:13:b6:89:f3:99:72:f1:c1:cc:38:24:
+                    7c:f4:74:bc:bf:ee:7f:3e:b0:7b:5a:9f:90:2d:01:
+                    b6:98:cc:6d:94
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Subject Alternative Name: 
+                DNS:localhost, IP Address:127.0.0.1
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                BB:C2:BA:2D:AB:6B:1F:59:0F:9D:E2:4D:CC:5A:9F:BD:84:32:39:C5
+            X509v3 Authority Key Identifier: 
+                32:65:0F:06:C2:14:12:C8:79:5A:3F:87:29:EF:84:9E:2A:B2:2F:AC
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:46:02:21:00:c9:a5:7b:7d:5c:30:17:33:33:16:6e:24:1b:
+        f4:9d:0e:0b:77:b4:9f:d8:9f:32:7d:b1:b3:d4:25:7d:c2:53:
+        c5:02:21:00:a5:01:b5:1f:fa:0a:52:cf:7e:ad:ae:16:b0:92:
+        8d:c3:5d:f5:72:8a:f7:de:19:77:f8:03:50:f3:97:89:4e:b8
