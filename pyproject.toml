@@ -2,12 +2,12 @@
 name = "p256scan"
 version = "1.0.0"
 description = "Auditoria passiva de P-256 e prontidao pos-quantica na borda TLS"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 src = ["."]
 
 [tool.ruff.lint]

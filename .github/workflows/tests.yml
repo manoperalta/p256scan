@@ -12,7 +12,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.10", "3.12", "3.13"]
+        # ubuntu-latest e 26.04 hoje; o manifest do setup-python nao tem build
+        # de 3.8/3.9 para essa imagem, entao a matriz comeca em 3.10.
+        python-version: ["3.10", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

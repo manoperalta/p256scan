@@ -131,7 +131,7 @@ python3 p256scan.py seu-dominio.com.br --fail-on warning --no-color || \
 
 ## Requisitos
 
-- Python 3.9 ou mais novo (testado de 3.9 a 3.13, sem dependências externas).
+- Python 3.10 ou mais novo (testado de 3.10 a 3.13, sem dependências externas).
 - `openssl` no PATH. Funciona com o 1.1.1 em diante; a detecção do grupo híbrido
   só devolve resultado positivo a partir do 3.5, porque versões anteriores não
   conhecem o `X25519MLKEM768`.
