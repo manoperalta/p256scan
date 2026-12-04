@@ -101,6 +101,29 @@ $ echo $?
 Esse cenário vira teste automatizado (`P256SCAN_INTEGRATION=1`): o próprio teste
 gera a CA P-256, sobe o servidor e exige que o scan reprove.
 
+## Rodando no servidor (Ubuntu)
+
+```bash
+sudo apt-get update && sudo apt-get install -y git openssl python3
+git clone https://github.com/manoperalta/p256scan.git
+cd p256scan
+python3 p256scan.py seu-dominio.com.br
+```
+
+Sem `pip install`: só o `openssl` do sistema e a biblioteca padrão do Python.
+Para usar como checagem automática, `--fail-on warning` devolve código 1 quando
+houver qualquer aviso e `--fail-on critical` (padrão) só quando o prazo de
+15/03/2027 estiver armado na cadeia:
+
+```bash
+0 6 * * 1 cd /opt/p256scan && python3 p256scan.py seu-dominio.com.br \
+  --quiet --no-color --fail-on warning >> /var/log/p256scan.log 2>&1
+```
+
+O grupo híbrido pós-quântico só aparece como negociado com OpenSSL 3.5 ou mais
+novo. Em OpenSSL 3.0 (o que vem no Ubuntu 24.04) o próprio cliente não fala
+ML-KEM, e o item sai como não negociado.
+
 ## Uso
 
 ```
