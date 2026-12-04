@@ -1,5 +1,7 @@
 # p256scan
 
+[![testes](https://github.com/manoperalta/p256scan/actions/workflows/tests.yml/badge.svg)](https://github.com/manoperalta/p256scan/actions/workflows/tests.yml)
+
 Um script Python que verifica se o servidor web de um domínio está exposto ao
 prazo de 15 de março de 2027, quando o Chrome deixa de confiar em certificados
 assinados por chaves ECDSA P-256 (secp256r1).
